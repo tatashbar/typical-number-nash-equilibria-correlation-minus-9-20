@@ -3,7 +3,7 @@
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
 Tohid Atashbar. Version 1.1, 18 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25370097 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25370098
+DOI: https://doi.org/10.5281/zenodo.25370097 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25400961 . Version 1.0: https://doi.org/10.5281/zenodo.25370098
 
 Changes in version 1.1: the abstract, the introduction and the reference list name the sixth text of the series, "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games" (version 1.0), and cite the current versions of the other texts (Gaussian 1.5, finite-variance 1.3, payoff correlation 1.4, concentration 1.2). The statement numbers of the payoff-correlation text cited here remain those of its version 1.2. There is no change in the mathematics, the programs or the results.
 
