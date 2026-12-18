@@ -8,7 +8,7 @@
 \urlstyle{same}
 \DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
 \DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
-\newcommand{\paperversion}{1.0}
+\newcommand{\paperversion}{1.1}
 \newcommand{\paperdate}{18 December 2026}
 \newcommand{\repourl}{https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\,#1}}
@@ -66,14 +66,16 @@ text, listed in Section~\ref{in10:var}, and finite interval and
 integer computations whose arithmetic assumptions are stated with
 them.
 The text belongs to a series with our texts ``The Typical Number
-of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.3,
+of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.5,
 doi:10.5281/zenodo.25341317), ``Finite-Variance Universality for
-the Typical Number of Nash Equilibria'' (version 1.1,
+the Typical Number of Nash Equilibria'' (version 1.3,
 doi:10.5281/zenodo.25362771), ``Payoff Correlation and the Typical
-Number of Nash Equilibria'' (version 1.2,
-doi:10.5281/zenodo.25363143) and ``Concentration of the Number of
+Number of Nash Equilibria'' (version 1.4,
+doi:10.5281/zenodo.25363143), ``Concentration of the Number of
 Nash Equilibria in Gaussian Bimatrix Games Across the Full
-Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353). The
+Correlation Range'' (version 1.2, doi:10.5281/zenodo.25365353) and
+``The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games''
+(version 1.0, doi:10.5281/zenodo.25400153). The
 paper has not yet been peer reviewed.
 \end{abstract}
 
@@ -211,6 +213,10 @@ competitor. Our concentration text \cite{concentration}
 controls fluctuations about $a_n$ for a prescribed sequence of
 correlations. Identifying the limit of the means still requires
 an argument across dimensions or a pair of matching bounds.
+Our text \cite{dimension} proves conditions that any failure of
+convergence of the means $a_n(r)$ must satisfy; it does not prove
+convergence, and whether the limit exists at every correlation
+remains open.
 
 Here the two bounds have different origins. For the lower tail
 we fix the candidate law and show that every nonzero system of
@@ -4177,10 +4183,11 @@ regeneration command.
 \addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{4pt}
-\bibitem{payoff} T. Atashbar (2026). \emph{Payoff Correlation and the Typical Number of Nash Equilibria}. Version 1.2, 17 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25363143} (all versions); version 1.2: \doi{10.5281/zenodo.25366701}.
-\bibitem{concentration} T. Atashbar (2026). \emph{Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range}. Version 1.0, 17 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25365353} (all versions); version 1.0: \doi{10.5281/zenodo.25365354}.
-\bibitem{gaussian} T. Atashbar (2026). \emph{The Typical Number of Nash Equilibria in Gaussian Bimatrix Games}. Version 1.3, 17 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25341317} (all versions); version 1.3: \doi{10.5281/zenodo.25365414}.
-\bibitem{univ} T. Atashbar (2026). \emph{Finite-Variance Universality for the Typical Number of Nash Equilibria}. Version 1.1, 17 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25362771} (all versions); version 1.1: \doi{10.5281/zenodo.25365415}.
+\bibitem{payoff} T. Atashbar (2026). \emph{Payoff Correlation and the Typical Number of Nash Equilibria}. Version 1.4, 18 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25363143} (all versions); version 1.2, whose statement numbers are cited here: \doi{10.5281/zenodo.25366701}.
+\bibitem{concentration} T. Atashbar (2026). \emph{Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range}. Version 1.2, 18 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25365353} (all versions).
+\bibitem{gaussian} T. Atashbar (2026). \emph{The Typical Number of Nash Equilibria in Gaussian Bimatrix Games}. Version 1.5, 18 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25341317} (all versions).
+\bibitem{univ} T. Atashbar (2026). \emph{Finite-Variance Universality for the Typical Number of Nash Equilibria}. Version 1.3, 18 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25362771} (all versions).
+\bibitem{dimension} T. Atashbar (2026). \emph{The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games}. Version 1.0, 18 December. Preprint, not yet peer reviewed. \doi{10.5281/zenodo.25400153} (all versions); version 1.0: \doi{10.5281/zenodo.25400154}.
 \bibitem{berg} J. Berg (2000). Statistical mechanics of random two-player games. \emph{Physical Review E} 61, 2327--2339. \doi{10.1103/PhysRevE.61.2327}. \arxiv{cond-mat/9910357}.
 \bibitem{be} J. Berg and A. Engel (1998). Matrix games, mixed strategies, and statistical mechanics. \emph{Physical Review Letters} 81, 4999--5002. \doi{10.1103/PhysRevLett.81.4999}. \arxiv{cond-mat/9809265}.
 \bibitem{bw} J. Berg and M. Weigt (1999). Entropy and typical properties of Nash equilibria in two-player games. \emph{Europhysics Letters} 48, 129--135. \doi{10.1209/epl/i1999-00456-2}. \arxiv{cond-mat/9905076}.

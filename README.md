@@ -2,8 +2,10 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Tohid Atashbar. Version 1.0, 18 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.1, 18 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25370097 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25370098
+
+Changes in version 1.1: the abstract, the introduction and the reference list name the sixth text of the series, "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games" (version 1.0), and cite the current versions of the other texts (Gaussian 1.5, finite-variance 1.3, payoff correlation 1.4, concentration 1.2). The statement numbers of the payoff-correlation text cited here remain those of its version 1.2. There is no change in the mathematics, the programs or the results.
 
 ## What this is
 
@@ -16,7 +18,7 @@ A paper (`paper/typical_number_nash_equilibria_correlation_minus_9_20.pdf`, with
 
 ## What the paper proves
 
-Consider an n x n bimatrix game whose cells are independent and whose two payoffs in each cell are standard Gaussian with correlation r. N_n(r) counts all pure and mixed Nash equilibria, L_n(r) = (1/n) log N_n(r), a_n(r) is the expectation of L_n(r), and r_0 = -9/20. Statement numbers are those of version 1.0.
+Consider an n x n bimatrix game whose cells are independent and whose two payoffs in each cell are standard Gaussian with correlation r. N_n(r) counts all pure and mixed Nash equilibria, L_n(r) = (1/n) log N_n(r), a_n(r) is the expectation of L_n(r), and r_0 = -9/20. Statement numbers are those of version 1.1 (the same as in version 1.0).
 
 1. **Theorem 1.1 (typical growth of the total and support counts, computer assisted).** For every deterministic sequence r_n -> r_0, a_n(r_n) -> S and L_n(r_n) -> S almost surely and in every finite L^a, where S is the value of a stationary solution and .1981269210 < S < .1981269238. For every deterministic integer sequence k_n with k_n/n -> p, where .33469910 < p < .33469922, the number of equilibria with both supports of size k_n has the same exponent S along r_n, almost surely. At r_0, for each fixed tolerance, the proportion of equilibria whose support fraction differs from p, or either normalized tie from its stationary value, by that tolerance or more is exponentially small with probability tending to one; so the support share of a uniformly chosen equilibrium converges in probability to p.
 2. **Theorem 5.4 (lower tail) and Corollary 5.5 (a band of support sizes), computer assisted.** At r_0 the count at support sizes k_n/n -> p exceeds e^{n(S - delta)} with probability tending to one; the band version holds uniformly near r_0. They rest on Theorem 5.3, a finite certificate of 6,993 unordered tests, and on public results of the payoff-correlation text (version 1.2).
@@ -78,10 +80,11 @@ bash code/replay_parts.sh               # path contraction, ray derivatives, roo
 - **Finite-Variance Universality for the Typical Number of Nash Equilibria** (independent payoffs from a general law with finite variance): https://github.com/tatashbar/finite-variance-universality-nash-equilibria , DOI https://doi.org/10.5281/zenodo.25362771 (all versions).
 - **Payoff Correlation and the Typical Number of Nash Equilibria** (Gaussian payoffs correlated within each cell: the exponent of the mean, growth and separation, identification near zero sum, the stationary branch and the inputs used here; this text cites its version 1.2): https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria , DOI https://doi.org/10.5281/zenodo.25363143 (all versions).
 - **Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range** (concentration of the log count uniformly over the closed correlation interval): https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25365353 (all versions).
+- **The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games** (Gaussian payoffs correlated within each cell: conditions that any failure of convergence of the means a_n(r) must satisfy; it does not prove convergence, and whether the limit exists at every correlation remains open): https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25400153 (all versions).
 
 ## Citation
 
-Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20. Version 1.0, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20. Version 1.1, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
 
 ## How this work was carried out
 
