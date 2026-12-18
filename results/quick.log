@@ -1,0 +1,32 @@
+Run quick in /tmp/tmp.3PFTmyFbVz
+PASS shared anchor, terminal forms and arithmetic sources
+PASS coverage, U > |f|, diagonal precisions, scale and tail arithmetic
+nodes 118 pairs 6993
+Identical lower/gridcheck.log
+Using saved field integrals and quadrature allowances.
+PASS rational geometry: 118 nodes, 13875 directions, 6993 unordered pairs
+Input SHA256 e0722b7352bf1302632ebfe34a27eed48d78315f369f9ba7ec412bec4e677771
+Nonzero standard slopes supplied: 24866
+Worst W upper -0.000003150697563066121453 at 42 39
+Smallest post-tail margin 0.000003150597563066121453
+Passing 6993 open 0
+PASS 256 exact synthetic maxima, including coincident breakpoints and nonconvex costs
+PASS exact edge search: 284138 edge cases over 6993 unordered maxima
+Passing conditional on upper integrals: 6993 open: 0
+PASS 6993 complete budgets. Worst pair 42 39 upper -0.000003150697563066121453 net slack 0.000003150597563066121453
+Root uncertainty, moment remainders and interval widths already included in each upper bound.
+Uniform field charges incl. exterior knots <=1.57e-8 per W. Additional two-sided field cutoff 1e-10.
+Identical lower/budget.log
+Identical vertices.csv
+Identical budget.csv
+PASS lower comparison over every retained pair
+PASS all 33 physical matrices upper triangular, every diagonal > 0.0014
+PASS initial M shift < 1e-12 and minimum M stretch > 0.106002
+PASS zero terminal shift, enhanced radius < 0.010 on unit ball, reference radius < 0.020
+minimum difference 5.1790003e-06, minimum ratio 2.9798511
+worst [1.27000000e+02 0.00000000e+00 1.00000000e+00 6.40238702e-06
+ 1.22338674e-06 5.17900028e-06]
+PASS 128 closed cells, 4 corners, 2 endpoints, 1024 integer checks, 1024 independent confirmations.
+All 1024 ledger rows matched byte for byte.
+PASS moving boundary and both inclusions
+PASS quick calculations. New outputs remain in /tmp/tmp.3PFTmyFbVz.

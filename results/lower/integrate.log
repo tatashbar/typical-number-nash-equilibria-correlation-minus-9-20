@@ -1,0 +1,36 @@
+Tasks 13875
+Tables ready in 8.79s.
+chunk 1 finished at 13.52s.
+chunk 3 finished at 13.60s.
+chunk 2 finished at 13.62s.
+chunk 0 finished at 13.70s.
+chunk 6 finished at 17.94s.
+chunk 4 finished at 18.00s.
+chunk 5 finished at 18.01s.
+chunk 7 finished at 18.06s.
+chunk 10 finished at 22.27s.
+chunk 9 finished at 22.30s.
+chunk 8 finished at 22.35s.
+chunk 11 finished at 22.42s.
+chunk 14 finished at 26.81s.
+chunk 13 finished at 26.86s.
+chunk 15 finished at 26.92s.
+chunk 12 finished at 26.93s.
+chunk 16 finished at 30.94s.
+chunk 17 finished at 31.12s.
+chunk 19 finished at 31.22s.
+chunk 18 finished at 31.41s.
+chunk 20 finished at 35.20s.
+chunk 21 finished at 35.45s.
+chunk 22 finished at 35.54s.
+chunk 23 finished at 35.86s.
+chunk 24 finished at 39.75s.
+chunk 25 finished at 39.96s.
+chunk 26 finished at 39.98s.
+chunk 27 finished at 40.35s.
+chunk 28 finished at 44.28s.
+chunk 29 finished at 44.36s.
+chunk 30 finished at 44.42s.
+chunk 31 finished at 44.63s.
+Excess on exterior lattice L 1.25869454109984e-10 D 2.36133322354729e-09
+PASS 13875 ordered directions. All 115200 points enclosed.

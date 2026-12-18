@@ -1,0 +1,7 @@
+anchor -9 20
+bbox 0x1.8387c5e865e37p-1 0x1.8387c73ffed1bp-1
+bbox 0x1.eeb812e5026ecp-2 0x1.eeb81594344b2p-2
+bbox 0x1.86ae316bb9e73p-1 0x1.86ae32c352d57p-1
+bbox 0x1.5bb7a3a964026p-3 0x1.5bb7a907c7bbp-3
+bbox 0x1.0c5b8604c61a7p-1 0x1.0c5b875c5f08bp-1
+bbox -0x1.1be0157cfad7fp-5 -0x1.1be000036bf59p-5

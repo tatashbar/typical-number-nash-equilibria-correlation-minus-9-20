@@ -1,0 +1,6 @@
+PASS rational geometry: 118 nodes, 13875 directions, 6993 unordered pairs
+Input SHA256 e0722b7352bf1302632ebfe34a27eed48d78315f369f9ba7ec412bec4e677771
+Nonzero standard slopes supplied: 24866
+Worst W upper -0.000003150697563066121453 at 42 39
+Smallest post-tail margin 0.000003150597563066121453
+Passing 6993 open 0

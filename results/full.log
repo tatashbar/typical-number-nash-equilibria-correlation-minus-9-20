@@ -1,0 +1,127 @@
+Run full in /tmp/tmp.gTqrVKsFqq
+PASS shared anchor, terminal forms and arithmetic sources
+PASS coverage, U > |f|, diagonal precisions, scale and tail arithmetic
+nodes 118 pairs 6993
+Identical lower/gridcheck.log
+dir=0 H=24 E<=1.67964719508e-10 peak=1.30483e-11 xy=-2.000,3.500 min=0.0535498 avg=0.25655 M=5.38248e+13
+dir=1 H=12 E<=7.74278365879e-12 peak=1.38802e-12 xy=2.500,2.000 min=0.14987 avg=0.479948 M=5.4126e+13
+Coefficient and derivative bounds 0.379068181109 2.2393184919 17.0201015271
+Coefficient and derivative bounds 0.419405135409 3.65151910996 28.4031600311
+Coefficient and derivative bounds 0.417040165495 3.37168771776 41.175450641
+Coefficient and derivative bounds 0.763047777503 1 1e-290
+Coefficient and derivative bounds 0.756895281374 1 1e-290
+Coefficient and derivative bounds 0.197646071973 6.68184717564 52.4725719847
+log Z midpoint integral [1.5955680423715597, 1.5955682633561816]
+p [0.33469910407348419, 0.3346992109858668]
+Direct full box S [0.19812664060802784, 0.19812720418681687]
+log Z midpoint integral [1.5955681522274447, 1.5955681535002877]
+At stationary root S [0.19812692100752266, 0.19812692378730606]
+PASS stationary formula, including contour and Gaussian tails.
+Tasks 13875
+Tables ready in 8.79s.
+chunk 1 finished at 13.52s.
+chunk 3 finished at 13.60s.
+chunk 2 finished at 13.62s.
+chunk 0 finished at 13.70s.
+chunk 6 finished at 17.94s.
+chunk 4 finished at 18.00s.
+chunk 5 finished at 18.01s.
+chunk 7 finished at 18.06s.
+chunk 10 finished at 22.27s.
+chunk 9 finished at 22.30s.
+chunk 8 finished at 22.35s.
+chunk 11 finished at 22.42s.
+chunk 14 finished at 26.81s.
+chunk 13 finished at 26.86s.
+chunk 15 finished at 26.92s.
+chunk 12 finished at 26.93s.
+chunk 16 finished at 30.94s.
+chunk 17 finished at 31.12s.
+chunk 19 finished at 31.22s.
+chunk 18 finished at 31.41s.
+chunk 20 finished at 35.20s.
+chunk 21 finished at 35.45s.
+chunk 22 finished at 35.54s.
+chunk 23 finished at 35.86s.
+chunk 24 finished at 39.75s.
+chunk 25 finished at 39.96s.
+chunk 26 finished at 39.98s.
+chunk 27 finished at 40.35s.
+chunk 28 finished at 44.28s.
+chunk 29 finished at 44.36s.
+chunk 30 finished at 44.42s.
+chunk 31 finished at 44.63s.
+Excess on exterior lattice L 1.25869454109984e-10 D 2.36133322354729e-09
+PASS 13875 ordered directions. All 115200 points enclosed.
+Identical value.log
+Identical integrals.csv
+Identical strip0.csv
+Identical strip1.csv
+PASS rational geometry: 118 nodes, 13875 directions, 6993 unordered pairs
+Input SHA256 e0722b7352bf1302632ebfe34a27eed48d78315f369f9ba7ec412bec4e677771
+Nonzero standard slopes supplied: 24866
+Worst W upper -0.000003150697563066121453 at 42 39
+Smallest post-tail margin 0.000003150597563066121453
+Passing 6993 open 0
+PASS 256 exact synthetic maxima, including coincident breakpoints and nonconvex costs
+PASS exact edge search: 284138 edge cases over 6993 unordered maxima
+Passing conditional on upper integrals: 6993 open: 0
+PASS 6993 complete budgets. Worst pair 42 39 upper -0.000003150697563066121453 net slack 0.000003150597563066121453
+Root uncertainty, moment remainders and interval widths already included in each upper bound.
+Uniform field charges incl. exterior knots <=1.57e-8 per W. Additional two-sided field cutoff 1e-10.
+Identical lower/budget.log
+Identical vertices.csv
+Identical budget.csv
+PASS lower comparison over every retained pair
+-0.944 0.296147148535 0 [0.09498356637, 0.09498356638]
+-0.944 0.296147148535 .744 [0.01602223083, 0.01602223083]
+.69 1.569582 .827 [0.01633804326, 0.01633804327]
+.69 1.569582 1 [0.14014016013, 0.14014016014]
+Identical scalar.log
+PASS 256 rational cases for the tree square, side reduction and Hermite identities
+Identical identity.log
+Inactive mean [-0.71733834,-0.23373232], tie minus mean [0.81130669,1.3037566], variance [0.34895999,0.69287968]
+Quadratic gap above .02, b [0.076821608,3.1888636]
+at probe 0.20021250782, grad -1.638846983e-05 -1.847369718e-06 -9.497224502e-06 6.872940322e-06 6.967273836e-06
+PASS leaves 671158 depth 55 max upper 0.200212989983
+Identical finite.log
+Hidden-mean covariance map [[[0.096969922,0.0970049974], [-0.306101176,-0.306043779], [1.6377373,1.63796255]], [[-0.144256145,-0.14422259], [0.292197879,0.292251434], [-0.132134511,-0.132005766]], [[0.28234921,0.282380746], [-0.0384179207,-0.0383707028], [0.0369780298,0.0370686292]]]
+hidden covariance 0.95 W-B(W): [0.444875008,0.445911096] [0.0899711817,0.0906994181] [0.685293047,0.685880033]
+mode 1 0.965 slack pivot > 38306 millionths
+verified enclosing factor, pivot > 5993 millionths
+mode -1 0.965 slack pivot > 555881 millionths
+verified enclosing factor, pivot > 5995 millionths
+second moment Z1*d [2.17458359,2.17461382]
+N=64 fourth moment interior upper 899.749477394
+Identical ball.log
+mode 1 variance pivot 0.2268047764587589
+mode 1 metric ratio strictly between 0.79 and 1.45
+verified enclosing factor, pivot > 1988 millionths
+mode -1 variance pivot 0.43858468742929674
+mode -1 metric ratio strictly between 0.79 and 1.45
+verified enclosing factor, pivot > 1988 millionths
+corners 1 1 gap 0.01, remaining rational pivot 0.10101614423342695
+corners 1 -1 gap 0.01, remaining rational pivot 0.08758364597258618
+corners -1 1 gap 0.01, remaining rational pivot 0.08758364597258618
+corners -1 -1 gap 0.01, remaining rational pivot 0.06313274370268196
+PASS enhanced projected comparison at radius 0.025
+Identical dual.log
+PASS path contraction transcript
+PASS ray derivative transcript
+PASS root and moment transcript, 4060 quartic and 1260 sextic intervals
+PASS 5000 points, both eliminations, all derivatives
+visited 1000000 leaves 499992 kept 480427 depth 37
+visited 2000000 leaves 999995 kept 971149 depth 37
+PASS factor 0.7 cap 0.20022 leaves 1121123 kept 1079337 depth 37 max upper 0.20021999995921
+PASS raw and projected widths, residual lengths [0.767356,0.875035]
+PASS 4096 corners per metric M < .106, E < .196, pivots above 0.168557 0.1321895
+PASS all 33 physical matrices upper triangular, every diagonal > 0.0014
+PASS initial M shift < 1e-12 and minimum M stretch > 0.106002
+PASS zero terminal shift, enhanced radius < 0.010 on unit ball, reference radius < 0.020
+minimum difference 5.1790003e-06, minimum ratio 2.9798511
+worst [1.27000000e+02 0.00000000e+00 1.00000000e+00 6.40238702e-06
+ 1.22338674e-06 5.17900028e-06]
+PASS 128 closed cells, 4 corners, 2 endpoints, 1024 integer checks, 1024 independent confirmations.
+All 1024 ledger rows matched byte for byte.
+PASS moving boundary and both inclusions
+PASS full calculations. New outputs remain in /tmp/tmp.gTqrVKsFqq.

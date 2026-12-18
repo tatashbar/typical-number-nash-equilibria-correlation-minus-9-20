@@ -1,0 +1,3 @@
+PASS 6993 complete budgets. Worst pair 42 39 upper -0.000003150697563066121453 net slack 0.000003150597563066121453
+Root uncertainty, moment remainders and interval widths already included in each upper bound.
+Uniform field charges incl. exterior knots <=1.57e-8 per W. Additional two-sided field cutoff 1e-10.

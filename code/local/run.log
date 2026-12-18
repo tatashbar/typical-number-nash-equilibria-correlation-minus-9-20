@@ -1,0 +1,4 @@
+PASS 5000 points, both eliminations, all derivatives
+visited 1000000 leaves 499992 kept 480427 depth 37
+visited 2000000 leaves 999995 kept 971149 depth 37
+PASS factor 0.7 cap 0.20022 leaves 1121123 kept 1079337 depth 37 max upper 0.20021999995921

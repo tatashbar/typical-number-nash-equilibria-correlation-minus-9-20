@@ -1,0 +1,11 @@
+mode 1 variance pivot 0.2268047764587589
+mode 1 metric ratio strictly between 0.79 and 1.45
+verified enclosing factor, pivot > 1988 millionths
+mode -1 variance pivot 0.43858468742929674
+mode -1 metric ratio strictly between 0.79 and 1.45
+verified enclosing factor, pivot > 1988 millionths
+corners 1 1 gap 0.01, remaining rational pivot 0.10101614423342695
+corners 1 -1 gap 0.01, remaining rational pivot 0.08758364597258618
+corners -1 1 gap 0.01, remaining rational pivot 0.08758364597258618
+corners -1 -1 gap 0.01, remaining rational pivot 0.06313274370268196
+PASS enhanced projected comparison at radius 0.025

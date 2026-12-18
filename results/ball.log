@@ -1,0 +1,8 @@
+Hidden-mean covariance map [[[0.096969922,0.0970049974], [-0.306101176,-0.306043779], [1.6377373,1.63796255]], [[-0.144256145,-0.14422259], [0.292197879,0.292251434], [-0.132134511,-0.132005766]], [[0.28234921,0.282380746], [-0.0384179207,-0.0383707028], [0.0369780298,0.0370686292]]]
+hidden covariance 0.95 W-B(W): [0.444875008,0.445911096] [0.0899711817,0.0906994181] [0.685293047,0.685880033]
+mode 1 0.965 slack pivot > 38306 millionths
+verified enclosing factor, pivot > 5993 millionths
+mode -1 0.965 slack pivot > 555881 millionths
+verified enclosing factor, pivot > 5995 millionths
+second moment Z1*d [2.17458359,2.17461382]
+N=64 fourth moment interior upper 899.749477394

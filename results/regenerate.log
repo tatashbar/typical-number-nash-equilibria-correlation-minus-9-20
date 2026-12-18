@@ -1,0 +1,11 @@
+New trial data in /tmp/tmp.YPVGx3T73D
+Maximum deviation from the certified knot table 0.0
+Exact reproduction True
+minimum difference 5.1790003e-06, minimum ratio 2.9798511
+worst [1.27000000e+02 0.00000000e+00 1.00000000e+00 6.40238702e-06
+ 1.22338674e-06 5.17900028e-06]
+PASS 128 closed cells, 4 corners, 2 endpoints, 1024 integer checks, 1024 independent confirmations.
+Reproduced the entire ledger.
+Reproduced a (1024,) float64
+Reproduced B (1024, 91, 91) float32
+Reproduced m (1024, 91) float64

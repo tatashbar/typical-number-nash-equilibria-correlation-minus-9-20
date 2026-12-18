@@ -1,0 +1,2 @@
+PASS raw and projected widths, residual lengths [0.767356,0.875035]
+PASS 4096 corners per metric M < .106, E < .196, pivots above 0.168557 0.1321895

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20"
+abstract: "For an n by n bimatrix game with independent standard Gaussian payoff pairs of within-cell correlation -9/20, the paper proves with computer assistance that the normalized logarithm of the number of Nash equilibria converges almost surely and in every L^a, along every deterministic sequence of correlations tending to -9/20, to the value S of a stationary solution, with .1981269210 < S < .1981269238; that the support share of a uniformly chosen equilibrium converges in probability to p, with .33469910 < p < .33469922; that counts at support sizes near pn have the same exponent; and that the identification holds on an open interval of correlations about -9/20 whose length is not computed. Not yet peer reviewed."
+keywords:
+  - random games
+  - Nash equilibria
+  - bimatrix games
+  - number of equilibria
+  - correlated payoffs
+  - computer-assisted proof

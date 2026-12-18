@@ -1,0 +1,9 @@
+PASS table.txt 4060 labeled intervals
+PASS sixth.txt 1260 labeled intervals
+PASS refined root fits inside the six working enclosures
+PASS 1024 ledger rows, all bounds in the certificate index and minimum location
+PASS 13875 integral records, 6993 complete budgets, worst upper -0.000003150697563066121453 at (42, 39)
+PASS stationary value and activity records
+PASS common stationary input
+PASS exact match to the covariance and root table of the payoff-correlation package
+PASS upper comparison records

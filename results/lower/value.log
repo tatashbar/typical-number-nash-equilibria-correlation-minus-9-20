@@ -1,0 +1,12 @@
+Coefficient and derivative bounds 0.379068181109 2.2393184919 17.0201015271
+Coefficient and derivative bounds 0.419405135409 3.65151910996 28.4031600311
+Coefficient and derivative bounds 0.417040165495 3.37168771776 41.175450641
+Coefficient and derivative bounds 0.763047777503 1 1e-290
+Coefficient and derivative bounds 0.756895281374 1 1e-290
+Coefficient and derivative bounds 0.197646071973 6.68184717564 52.4725719847
+log Z midpoint integral [1.5955680423715597, 1.5955682633561816]
+p [0.33469910407348419, 0.3346992109858668]
+Direct full box S [0.19812664060802784, 0.19812720418681687]
+log Z midpoint integral [1.5955681522274447, 1.5955681535002877]
+At stationary root S [0.19812692100752266, 0.19812692378730606]
+PASS stationary formula, including contour and Gaussian tails.
